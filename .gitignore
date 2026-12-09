@@ -1,0 +1,6 @@
+# Generado para el portafolio
+target/
+*.class
+.idea/
+.env
+*.iml
